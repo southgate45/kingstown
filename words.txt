@@ -1,0 +1,4 @@
+# Kingstown word list. Put words on their own lines or with spaces between.
+# 2 to 8 letters each. Lines starting with # are ignored.
+rig sun cat dog bus hat pig
+cup star duck fish barn tree
